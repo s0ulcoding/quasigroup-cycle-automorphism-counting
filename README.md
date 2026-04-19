@@ -21,7 +21,7 @@ The algorithm has successfully computed values up to $n=18, k=15$. Some of these
 | 5 | 0 | 144 | 32 | 15 | - | - |
 | 6 | 0 | 2592 | 768 | 75 | 0 | - |
 | 7 | 0 | 0 | 41472 | 4000 | 288 | 133 |
-*(Full table is available in the /data directory)*
+*(Full table is available in the "program output")*
 
 ## Build & Run
 To compile the project with MPI support:
