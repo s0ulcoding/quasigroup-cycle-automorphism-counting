@@ -14,10 +14,7 @@ The theoretical framework is based on the research by **G.N. Titov and A.K. Gals
 
 ## Results
 The algorithm has successfully computed values up to $n=18, k=18$. Some of these results are being contributed to the OEIS.
-
-================================================================================
     n    k                                           l(n, k)       Time (s)
---------------------------------------------------------------------------------
     4    2                                                16          0.000
     4    3                                                 9          0.000
     4    4                                                 0          0.000
