@@ -28,6 +28,7 @@ To compile the project with MPI support:
 mpic++ -O3 src/*.cpp -o quasigroup_count
 mpirun -np 8 ./quasigroup_count
 
-References
+##References
 Titov G.N., Galstyan A.K. Recitation of the finite order quasigroups with a cycle automorphism. BJIST, Volume 2, Issue 2, April 2017.
+
 Wanless I.M. Diagonally cyclic latin squares. J. Combin. Des. 2004.
