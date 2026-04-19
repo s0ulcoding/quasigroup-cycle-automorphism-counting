@@ -1,4 +1,4 @@
-Parallel Quasigroup Enumeration System (MPI-based)
+Parallel Quasigroup Enumeration System 
 Processes: 8
 ================================================================================
     n    k                                           l(n, k)       Time (s)
